@@ -19,7 +19,7 @@ A production-ready Python pipeline that converts scanned PDFs into structured Ma
 ## Project Structure
 
 ```
-Bac/
+docai-rag-pipeline/
 ├── parsers/           # Document parsing modules
 │   ├── pdf_parser.py      # PDF → image conversion
 │   ├── ocr_parser.py      # PaddleOCR extraction
