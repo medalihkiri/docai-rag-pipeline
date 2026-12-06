@@ -1,0 +1,33 @@
+# PDF Processing
+pdf2image>=1.16.3
+PyMuPDF>=1.23.0
+
+# OCR
+paddlepaddle>=2.5.0
+paddleocr>=2.7.0
+
+# Layout Detection (optional - falls back to heuristics if unavailable)
+layoutparser>=0.3.4
+torch>=2.0.0
+transformers>=4.30.0
+# detectron2 - install separately: pip install detectron2 (for LayoutParser)
+
+# Math Formula (Nougat)
+nougat-ocr>=0.1.0
+
+# Image Processing & Computer Vision
+opencv-python>=4.8.0
+numpy>=1.24.0
+Pillow>=10.0.0
+
+# RAG & Text Splitting
+langchain>=0.1.0
+langchain-text-splitters>=0.0.1
+
+# Utilities
+tqdm>=4.65.0
+loguru>=0.7.0
+
+# Optional: GPU acceleration (uncomment for CUDA)
+# paddlepaddle-gpu>=2.5.0
+# torch (with CUDA)
